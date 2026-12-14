@@ -2,7 +2,7 @@
 $host = 'localhost';
 $user = 'root';
 $password = '';
-$name = 'Pinigina'; 
+$name = 'babicina'; 
 $link = mysqli_connect($host,$user,$password,$name);
 
 $query = "SELECT * FROM test";
